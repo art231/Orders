@@ -1,0 +1,56 @@
+# Общие системные файлы
+.DS_Store
+Thumbs.db
+*.log
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+packages/
+TestResults/
+
+# Зависимости
+node_modules/
+.npm/
+.yarn/
+
+# Сборки
+build/
+dist/
+
+# Файлы окружения
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Docker
+docker-compose.override.yml
+
+# Frontend
+/.pnp
+.pnp.js
+/coverage
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.cache/
+.parcel-cache/
+.next/
+out/
+.nuxt/
+.output/
+.vuepress/dist
+.temp
+.tmp
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
